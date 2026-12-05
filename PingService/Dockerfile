@@ -23,7 +23,7 @@ RUN dotnet publish -c Release -o /app/publish
 
 # Runtime stage
 # Runtime-only ASP.NET image: much smaller than the SDK image.
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 
 # Copy published app
