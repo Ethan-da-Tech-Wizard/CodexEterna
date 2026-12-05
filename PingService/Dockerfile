@@ -2,7 +2,7 @@
 
 # Build stage
 # SDK image (large, includes compilers) used only to build; it does not ship in the final image.
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 # Copy project file and restore dependencies
