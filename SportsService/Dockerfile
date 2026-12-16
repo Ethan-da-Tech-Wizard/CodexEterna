@@ -1,7 +1,7 @@
 # Dockerfile for Python Sports Service
 
 # Slim Debian-based Python 3.12 image keeps the final image small.
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 # Set working directory
 WORKDIR /app
